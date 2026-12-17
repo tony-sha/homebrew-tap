@@ -1,16 +1,11 @@
 cask "opendive" do
-  version "0.2.0"
-  sha256 "b71ee025a69665bedd4ac6e6f3e56a4d7a1fbf4193fe95587359bf926f7fad81"
+  version "1.0.0"
+  sha256 "aca0f2203999b1a191a7eb8456bf46d28cdeb1a0a4558ea4f55b28b0394c0c85"
 
   url "https://github.com/tony-sha/opendive/releases/download/v#{version}/OpenDive-v#{version}-arm64.dmg"
   name "OpenDive"
-  desc "Cross-platform real-time computer-use and Inkwash desktop agent"
+  desc "Native macOS AI desktop agent with Liquid Glass HUD, local memory & Live Companion"
   homepage "https://github.com/tony-sha/opendive"
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
 
   depends_on arch: :arm64
   depends_on macos: ">= :sonoma"
@@ -19,19 +14,7 @@ cask "opendive" do
 
   zap trash: [
     "~/Library/Application Support/OpenDive",
-    "~/Library/Caches/oss.opendive.app",
-    "~/Library/Logs/OpenDive",
-    "~/Library/Preferences/oss.opendive.app.plist",
-    "~/.opendive",
+    "~/Library/Preferences/com.opendive.mac.plist",
+    "~/Library/Saved Application State/com.opendive.mac.savedState",
   ]
-
-  caveats <<~EOS
-    If macOS Gatekeeper reports that OpenDive.app is damaged or from an unidentified developer,
-    clear the quarantine attribute before launching:
-
-      xattr -cr /Applications/OpenDive.app
-
-    On first launch, grant Accessibility, Screen Recording, and Microphone permissions
-    in System Settings -> Privacy & Security so OpenDive can inspect and control your desktop.
-  EOS
 end
