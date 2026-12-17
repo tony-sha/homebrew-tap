@@ -1,6 +1,6 @@
-# OpenDive Homebrew Tap
+# homebrew-tap
 
-Official Homebrew tap for [OpenDive](https://github.com/tony-sha/opendive).
+Official Homebrew tap for [OpenDive](https://github.com/tony-sha/opendive) — Native macOS AI Desktop Agent (Apple Silicon).
 
 ## Install
 
@@ -8,14 +8,14 @@ Official Homebrew tap for [OpenDive](https://github.com/tony-sha/opendive).
 brew install --cask tony-sha/tap/opendive
 ```
 
-If macOS Gatekeeper blocks first launch on ad-hoc/locally-signed builds:
+## Upgrade
 
 ```bash
-xattr -cr /Applications/OpenDive.app
+brew upgrade --cask tony-sha/tap/opendive
 ```
 
 ## Uninstall
 
 ```bash
-brew uninstall --cask --zap opendive
+brew uninstall --cask opendive
 ```
