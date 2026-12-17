@@ -5,13 +5,14 @@ Official Homebrew tap for [OpenDive](https://github.com/tony-sha/opendive) — N
 ## Install
 
 ```bash
-brew install --cask tony-sha/tap/opendive
+brew tap tony-sha/tap
+brew install --cask opendive
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask tony-sha/tap/opendive
+brew upgrade --cask opendive
 ```
 
 ## Uninstall
