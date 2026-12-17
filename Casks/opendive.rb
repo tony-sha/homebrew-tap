@@ -8,7 +8,7 @@ cask "opendive" do
   homepage "https://github.com/tony-sha/opendive"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "OpenDive.app"
 
